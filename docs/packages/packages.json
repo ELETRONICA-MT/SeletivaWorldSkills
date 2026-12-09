@@ -1,13 +1,5 @@
 [
   {
-    "id": "pkg-18",
-    "name": "SC59-BEC",
-    "mount": "SMD",
-    "aliases": [],
-    "image": "",
-    "virtual": false
-  },
-  {
     "id": "pkg-19",
     "name": "SOT23",
     "mount": "SMD",
@@ -526,5 +518,13 @@
     "aliases": [],
     "virtual": false,
     "image": "photos/pkg-17-98880142-78c4-4ce8-8b0c-b92624e9be6b.webp"
+  },
+  {
+    "id": "pkg-18",
+    "name": "SC59-BEC",
+    "mount": "SMD",
+    "aliases": [],
+    "virtual": false,
+    "image": "photos/pkg-18-f3d95406-c32f-496a-82c0-84eccabd0e0a.webp"
   }
 ]
