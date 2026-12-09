@@ -1,13 +1,5 @@
 [
   {
-    "id": "pkg-24",
-    "name": "SOD80",
-    "mount": "SMD",
-    "aliases": [],
-    "image": "",
-    "virtual": false
-  },
-  {
     "id": "pkg-25",
     "name": "E2,5-6Ų",
     "mount": "PTH",
@@ -526,5 +518,13 @@
     "aliases": [],
     "virtual": false,
     "image": "photos/pkg-23-c65ab995-f55c-4e24-9bdb-b9f907cbde3e.webp"
+  },
+  {
+    "id": "pkg-24",
+    "name": "SOD80",
+    "mount": "SMD",
+    "aliases": [],
+    "virtual": false,
+    "image": "photos/pkg-24-f888fdd2-eace-4a59-b457-b18edaad03d1.webp"
   }
 ]
