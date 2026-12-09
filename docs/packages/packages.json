@@ -1,13 +1,5 @@
 [
   {
-    "id": "pkg-17",
-    "name": "R0.25W",
-    "mount": "PTH",
-    "aliases": [],
-    "image": "",
-    "virtual": false
-  },
-  {
     "id": "pkg-18",
     "name": "SC59-BEC",
     "mount": "SMD",
@@ -526,5 +518,13 @@
     "aliases": [],
     "virtual": false,
     "image": "photos/pkg-16-17e2a2a5-dd4f-434e-ab3f-938efc23045c.webp"
+  },
+  {
+    "id": "pkg-17",
+    "name": "R0.25W",
+    "mount": "PTH",
+    "aliases": [],
+    "virtual": false,
+    "image": "photos/pkg-17-98880142-78c4-4ce8-8b0c-b92624e9be6b.webp"
   }
 ]
