@@ -1,16 +1,5 @@
 [
   {
-    "id": "pkg-1",
-    "name": "DIP6",
-    "mount": "PTH",
-    "aliases": [
-      "DIL06",
-      "DIP-6"
-    ],
-    "image": "",
-    "virtual": false
-  },
-  {
     "id": "pkg-2",
     "name": "DIP8",
     "mount": "PTH",
@@ -526,5 +515,16 @@
     "aliases": [],
     "image": "",
     "virtual": false
+  },
+  {
+    "id": "pkg-1",
+    "name": "DIP6",
+    "mount": "PTH",
+    "aliases": [
+      "DIL06",
+      "DIP-6"
+    ],
+    "virtual": false,
+    "image": ""
   }
 ]
