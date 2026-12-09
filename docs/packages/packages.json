@@ -1,16 +1,5 @@
 [
   {
-    "id": "pkg-8",
-    "name": "SOIC14",
-    "mount": "SMD",
-    "aliases": [
-      "SO14",
-      "SOIC-14"
-    ],
-    "image": "",
-    "virtual": false
-  },
-  {
     "id": "pkg-9",
     "name": "TO220",
     "mount": "PTH",
@@ -526,5 +515,16 @@
     ],
     "virtual": false,
     "image": "photos/pkg-7-3792b257-5acb-447a-aa28-22809619b4ca.webp"
+  },
+  {
+    "id": "pkg-8",
+    "name": "SOIC14",
+    "mount": "SMD",
+    "aliases": [
+      "SO14",
+      "SOIC-14"
+    ],
+    "virtual": false,
+    "image": "photos/pkg-8-950fcf6d-4b5a-4de0-9e1d-218aa258848c.webp"
   }
 ]
