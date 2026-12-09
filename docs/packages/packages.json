@@ -1,16 +1,5 @@
 [
   {
-    "id": "pkg-11",
-    "name": "TO252",
-    "mount": "SMD",
-    "aliases": [
-      "DPAK",
-      "TO-252"
-    ],
-    "image": "",
-    "virtual": false
-  },
-  {
     "id": "pkg-12",
     "name": "D2PAK-3",
     "mount": "SMD",
@@ -526,5 +515,16 @@
     ],
     "virtual": false,
     "image": "photos/pkg-10-d272f89e-f328-4d52-8265-4227b89558dc.webp"
+  },
+  {
+    "id": "pkg-11",
+    "name": "TO252",
+    "mount": "SMD",
+    "aliases": [
+      "DPAK",
+      "TO-252"
+    ],
+    "virtual": false,
+    "image": "photos/pkg-11-49ebf91d-a2b3-4bc7-b99e-5462e6309517.webp"
   }
 ]
