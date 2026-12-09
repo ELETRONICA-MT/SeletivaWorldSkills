@@ -1,0 +1,530 @@
+[
+  {
+    "id": "pkg-1",
+    "name": "DIP6",
+    "mount": "PTH",
+    "aliases": [
+      "DIL06",
+      "DIP-6"
+    ],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-2",
+    "name": "DIP8",
+    "mount": "PTH",
+    "aliases": [
+      "DIL08",
+      "DIP-8",
+      "PDIP8",
+      "DIP08"
+    ],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-3",
+    "name": "DIP14",
+    "mount": "PTH",
+    "aliases": [
+      "DIL14",
+      "DIP-14"
+    ],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-4",
+    "name": "DIP16",
+    "mount": "PTH",
+    "aliases": [
+      "DIP762W53P254L1969H508Q16B",
+      "DIL16"
+    ],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-5",
+    "name": "DIP18",
+    "mount": "PTH",
+    "aliases": [
+      "DIL18"
+    ],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-6",
+    "name": "DIP28",
+    "mount": "PTH",
+    "aliases": [
+      "DIL28"
+    ],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-7",
+    "name": "SOIC8",
+    "mount": "SMD",
+    "aliases": [
+      "SO08",
+      "SOIC-8"
+    ],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-8",
+    "name": "SOIC14",
+    "mount": "SMD",
+    "aliases": [
+      "SO14",
+      "SOIC-14"
+    ],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-9",
+    "name": "TO220",
+    "mount": "PTH",
+    "aliases": [
+      "TO220AV",
+      "TO-220"
+    ],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-10",
+    "name": "TO92",
+    "mount": "PTH",
+    "aliases": [
+      "TO92-CBE",
+      "TO-92"
+    ],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-11",
+    "name": "TO252",
+    "mount": "SMD",
+    "aliases": [
+      "DPAK",
+      "TO-252"
+    ],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-12",
+    "name": "D2PAK-3",
+    "mount": "SMD",
+    "aliases": [
+      "D2PACK",
+      "TO263"
+    ],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-13",
+    "name": "DO-214AC",
+    "mount": "SMD",
+    "aliases": [
+      "SMA"
+    ],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-14",
+    "name": "R0805",
+    "mount": "SMD",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-15",
+    "name": "C0805",
+    "mount": "SMD",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-16",
+    "name": "LED0805",
+    "mount": "SMD",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-17",
+    "name": "R0.25W",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-18",
+    "name": "SC59-BEC",
+    "mount": "SMD",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-19",
+    "name": "SOT23",
+    "mount": "SMD",
+    "aliases": [
+      "SOT-23"
+    ],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-20",
+    "name": "LED3MM",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-21",
+    "name": "LED5MM",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-22",
+    "name": "DO35-10",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-23",
+    "name": "DO201-15",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-24",
+    "name": "SOD80",
+    "mount": "SMD",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-25",
+    "name": "E2,5-6Ų",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-26",
+    "name": "E2,5-7Ų",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-27",
+    "name": "E2,5-8Ų",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-28",
+    "name": "C2,5-2.54X5",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-29",
+    "name": "C5,08-MYLAR",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-30",
+    "name": "C10,16",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-31",
+    "name": "C15B6",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-32",
+    "name": "3RP/1610N",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-33",
+    "name": "RS3",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-34",
+    "name": "RTRIMT93YA",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-35",
+    "name": "HEADER/2-M",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-36",
+    "name": "HEADER/2-F",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-37",
+    "name": "HEADER/3-M",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-38",
+    "name": "HEADER/3-F",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-39",
+    "name": "HEADER/6-M",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-40",
+    "name": "AK500/2",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-41",
+    "name": "AK500/2-SHORT",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-42",
+    "name": "AK500/3",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-43",
+    "name": "KK-156-3",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-44",
+    "name": "THT-7.5",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-45",
+    "name": "HDSP-M",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-46",
+    "name": "DIP_SWITCH_4VIAS",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-47",
+    "name": "SOQUETE-CR2032",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-48",
+    "name": "PIEZO",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-49",
+    "name": "QS",
+    "mount": "PTH",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-50",
+    "name": "433MHZ-RX",
+    "mount": "",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-51",
+    "name": "433MHZ-TX",
+    "mount": "",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-52",
+    "name": "ADDRES-8",
+    "mount": "",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-53",
+    "name": "BAR_LED",
+    "mount": "",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-54",
+    "name": "CHAVE_CENTRO",
+    "mount": "",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-55",
+    "name": "JT9S-1P-1",
+    "mount": "",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-56",
+    "name": "47UH",
+    "mount": "",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-57",
+    "name": "TP",
+    "mount": "",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-58",
+    "name": "PAD_GARFINHO",
+    "mount": "",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-59",
+    "name": "PAD_CONEXAO",
+    "mount": "",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-60",
+    "name": "HEADER_MOD",
+    "mount": "",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  },
+  {
+    "id": "pkg-61",
+    "name": "RLY-12,2-12",
+    "mount": "",
+    "aliases": [],
+    "image": "",
+    "virtual": false
+  }
+]
