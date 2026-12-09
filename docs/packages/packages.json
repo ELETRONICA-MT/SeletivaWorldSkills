@@ -1,16 +1,5 @@
 [
   {
-    "id": "pkg-9",
-    "name": "TO220",
-    "mount": "PTH",
-    "aliases": [
-      "TO220AV",
-      "TO-220"
-    ],
-    "image": "",
-    "virtual": false
-  },
-  {
     "id": "pkg-10",
     "name": "TO92",
     "mount": "PTH",
@@ -526,5 +515,16 @@
     ],
     "virtual": false,
     "image": "photos/pkg-8-950fcf6d-4b5a-4de0-9e1d-218aa258848c.webp"
+  },
+  {
+    "id": "pkg-9",
+    "name": "TO220",
+    "mount": "PTH",
+    "aliases": [
+      "TO220AV",
+      "TO-220"
+    ],
+    "virtual": false,
+    "image": "photos/pkg-9-618138fc-a885-488d-a64c-acdb3e539a8f.webp"
   }
 ]
