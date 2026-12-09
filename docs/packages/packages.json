@@ -1,15 +1,5 @@
 [
   {
-    "id": "pkg-6",
-    "name": "DIP28",
-    "mount": "PTH",
-    "aliases": [
-      "DIL28"
-    ],
-    "image": "",
-    "virtual": false
-  },
-  {
     "id": "pkg-7",
     "name": "SOIC8",
     "mount": "SMD",
@@ -526,5 +516,15 @@
     ],
     "virtual": false,
     "image": "photos/pkg-5-b43324d7-6160-49ba-b602-4046c8e66b5b.webp"
+  },
+  {
+    "id": "pkg-6",
+    "name": "DIP28",
+    "mount": "PTH",
+    "aliases": [
+      "DIL28"
+    ],
+    "virtual": false,
+    "image": "photos/pkg-6-225fb6f1-e07d-456c-957e-31b65f2efcf9.webp"
   }
 ]
