@@ -1,13 +1,5 @@
 [
   {
-    "id": "pkg-26",
-    "name": "E2,5-7Ų",
-    "mount": "PTH",
-    "aliases": [],
-    "image": "",
-    "virtual": false
-  },
-  {
     "id": "pkg-27",
     "name": "E2,5-8Ų",
     "mount": "PTH",
@@ -526,5 +518,13 @@
     "aliases": [],
     "virtual": false,
     "image": "photos/pkg-25-0345d4e9-53c8-4f3c-96cd-a41e09582498.webp"
+  },
+  {
+    "id": "pkg-26",
+    "name": "E2,5-7Ų",
+    "mount": "PTH",
+    "aliases": [],
+    "virtual": false,
+    "image": "photos/pkg-26-ef4360a6-e2a2-4a43-b242-f2fce960d033.webp"
   }
 ]
