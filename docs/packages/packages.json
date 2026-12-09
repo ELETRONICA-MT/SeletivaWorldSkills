@@ -1,16 +1,5 @@
 [
   {
-    "id": "pkg-7",
-    "name": "SOIC8",
-    "mount": "SMD",
-    "aliases": [
-      "SO08",
-      "SOIC-8"
-    ],
-    "image": "",
-    "virtual": false
-  },
-  {
     "id": "pkg-8",
     "name": "SOIC14",
     "mount": "SMD",
@@ -526,5 +515,16 @@
     ],
     "virtual": false,
     "image": "photos/pkg-6-225fb6f1-e07d-456c-957e-31b65f2efcf9.webp"
+  },
+  {
+    "id": "pkg-7",
+    "name": "SOIC8",
+    "mount": "SMD",
+    "aliases": [
+      "SO08",
+      "SOIC-8"
+    ],
+    "virtual": false,
+    "image": "photos/pkg-7-3792b257-5acb-447a-aa28-22809619b4ca.webp"
   }
 ]
