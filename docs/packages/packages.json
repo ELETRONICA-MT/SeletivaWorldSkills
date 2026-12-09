@@ -1,16 +1,5 @@
 [
   {
-    "id": "pkg-10",
-    "name": "TO92",
-    "mount": "PTH",
-    "aliases": [
-      "TO92-CBE",
-      "TO-92"
-    ],
-    "image": "",
-    "virtual": false
-  },
-  {
     "id": "pkg-11",
     "name": "TO252",
     "mount": "SMD",
@@ -526,5 +515,16 @@
     ],
     "virtual": false,
     "image": "photos/pkg-9-618138fc-a885-488d-a64c-acdb3e539a8f.webp"
+  },
+  {
+    "id": "pkg-10",
+    "name": "TO92",
+    "mount": "PTH",
+    "aliases": [
+      "TO92-CBE",
+      "TO-92"
+    ],
+    "virtual": false,
+    "image": "photos/pkg-10-d272f89e-f328-4d52-8265-4227b89558dc.webp"
   }
 ]
