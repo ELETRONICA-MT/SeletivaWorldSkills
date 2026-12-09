@@ -1,18 +1,5 @@
 [
   {
-    "id": "pkg-2",
-    "name": "DIP8",
-    "mount": "PTH",
-    "aliases": [
-      "DIL08",
-      "DIP-8",
-      "PDIP8",
-      "DIP08"
-    ],
-    "image": "",
-    "virtual": false
-  },
-  {
     "id": "pkg-3",
     "name": "DIP14",
     "mount": "PTH",
@@ -526,5 +513,18 @@
     ],
     "virtual": false,
     "image": "photos/pkg-1-fb3e0bbc-f79c-4cf6-bfc4-f71a4615d0ff.webp"
+  },
+  {
+    "id": "pkg-2",
+    "name": "DIP8",
+    "mount": "PTH",
+    "aliases": [
+      "DIL08",
+      "DIP-8",
+      "PDIP8",
+      "DIP08"
+    ],
+    "virtual": false,
+    "image": "photos/pkg-2-4bae3a81-feac-4583-9978-413940a5d72c.webp"
   }
 ]
