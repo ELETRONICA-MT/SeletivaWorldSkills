@@ -1,16 +1,5 @@
 [
   {
-    "id": "pkg-4",
-    "name": "DIP16",
-    "mount": "PTH",
-    "aliases": [
-      "DIP762W53P254L1969H508Q16B",
-      "DIL16"
-    ],
-    "image": "",
-    "virtual": false
-  },
-  {
     "id": "pkg-5",
     "name": "DIP18",
     "mount": "PTH",
@@ -526,5 +515,16 @@
     ],
     "virtual": false,
     "image": "photos/pkg-3-5e154512-791e-41a5-9435-66a7cf368298.webp"
+  },
+  {
+    "id": "pkg-4",
+    "name": "DIP16",
+    "mount": "PTH",
+    "aliases": [
+      "DIP762W53P254L1969H508Q16B",
+      "DIL16"
+    ],
+    "virtual": false,
+    "image": "photos/pkg-4-686148f9-71dc-4735-b218-44c15da87da9.webp"
   }
 ]
