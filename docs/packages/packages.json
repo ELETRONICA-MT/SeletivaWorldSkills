@@ -1,16 +1,5 @@
 [
   {
-    "id": "pkg-3",
-    "name": "DIP14",
-    "mount": "PTH",
-    "aliases": [
-      "DIL14",
-      "DIP-14"
-    ],
-    "image": "",
-    "virtual": false
-  },
-  {
     "id": "pkg-4",
     "name": "DIP16",
     "mount": "PTH",
@@ -526,5 +515,16 @@
     ],
     "virtual": false,
     "image": "photos/pkg-2-4bae3a81-feac-4583-9978-413940a5d72c.webp"
+  },
+  {
+    "id": "pkg-3",
+    "name": "DIP14",
+    "mount": "PTH",
+    "aliases": [
+      "DIL14",
+      "DIP-14"
+    ],
+    "virtual": false,
+    "image": "photos/pkg-3-5e154512-791e-41a5-9435-66a7cf368298.webp"
   }
 ]
