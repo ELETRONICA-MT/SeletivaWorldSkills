@@ -1,15 +1,5 @@
 [
   {
-    "id": "pkg-5",
-    "name": "DIP18",
-    "mount": "PTH",
-    "aliases": [
-      "DIL18"
-    ],
-    "image": "",
-    "virtual": false
-  },
-  {
     "id": "pkg-6",
     "name": "DIP28",
     "mount": "PTH",
@@ -526,5 +516,15 @@
     ],
     "virtual": false,
     "image": "photos/pkg-4-686148f9-71dc-4735-b218-44c15da87da9.webp"
+  },
+  {
+    "id": "pkg-5",
+    "name": "DIP18",
+    "mount": "PTH",
+    "aliases": [
+      "DIL18"
+    ],
+    "virtual": false,
+    "image": "photos/pkg-5-b43324d7-6160-49ba-b602-4046c8e66b5b.webp"
   }
 ]
